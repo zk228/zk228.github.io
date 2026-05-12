@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zuha Kaleem — Product Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Side Navigation -->
+  <nav class="side-nav" aria-label="Primary navigation">
+    <div class="nav-logo">ZK</div>
+    <ul class="nav-links" role="list">
+      <li>
+        <a href="#hero" class="nav-item active" data-section="hero" aria-label="Home">
+          <span class="nav-dot"></span>
+          <span class="nav-label">Home</span>
+        </a>
+      </li>
+      <li>
+        <a href="#work" class="nav-item" data-section="work" aria-label="Work">
+          <span class="nav-dot"></span>
+          <span class="nav-label">Work</span>
+        </a>
+      </li>
+      <li>
+        <a href="#about" class="nav-item" data-section="about" aria-label="About">
+          <span class="nav-dot"></span>
+          <span class="nav-label">About</span>
+        </a>
+      </li>
+      <li>
+        <a href="#contact" class="nav-item" data-section="contact" aria-label="Contact">
+          <span class="nav-dot"></span>
+          <span class="nav-label">Contact</span>
+        </a>
+      </li>
+    </ul>
+    <div class="nav-bottom" aria-hidden="true"></div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="hero">
+
+    <!-- Parallax Background Layers -->
+    <div class="parallax-container" aria-hidden="true">
+      <div class="parallax-layer layer-1">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+      </div>
+      <div class="parallax-layer layer-2">
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+      </div>
+      <div class="parallax-layer layer-3">
+        <div class="shape shape-5"></div>
+        <div class="shape shape-6"></div>
+        <div class="shape shape-7"></div>
+      </div>
+      <div class="noise-overlay"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="hero-content">
+      <p class="hero-eyebrow">Product Designer</p>
+      <h1 class="hero-title">
+        <span class="title-greeting">Hi, I'm</span>
+        <span class="title-name">Zuha Kaleem</span>
+      </h1>
+      <p class="hero-description">
+        Crafting meaningful digital experiences at the intersection of design, empathy, and clarity.
+      </p>
+      <a href="#work" class="hero-cta">
+        <span>Explore My Work</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+  </section>
+
+  <!-- Placeholder sections -->
+  <section id="work"    class="placeholder-section">Work</section>
+  <section id="about"   class="placeholder-section">About</section>
+  <section id="contact" class="placeholder-section">Contact</section>
+
+  <script src="script.js"></script>
+</body>
+</html>
